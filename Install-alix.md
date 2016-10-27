@@ -1,3 +1,1 @@
-- install Redis (http://redis.io/download)
-- install redis-py (https://pypi.python.org/pypi/redis)
-- copy alix.py and skeleton_ms.py in your microservices folder
+- 
